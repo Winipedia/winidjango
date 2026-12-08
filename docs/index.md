@@ -74,18 +74,18 @@ Full type hints, automatic logging, and comprehensive error handling
 
 - **[Database Utilities](db.md)** - High-performance bulk operations,
   model utilities, field introspection, and SQL helpers
-  - Bulk create/update/delete operations
-  - Automatic dependency resolution with topological sorting
-  - Deletion simulation and bulk comparison
-  - BaseModel abstract class
-  - Field and SQL utilities
+    - Bulk create/update/delete operations
+    - Automatic dependency resolution with topological sorting
+    - Deletion simulation and bulk comparison
+    - BaseModel abstract class
+    - Field and SQL utilities
 
 - **[Management Commands](commands.md)**
   Command framework with automatic logging and structured data import
-  - ABCBaseCommand template method pattern
-  - ImportDataBaseCommand for data imports
-  - Built-in arguments (dry-run, batch size, threading, etc.)
-  - Complete examples and best practices
+    - ABCBaseCommand template method pattern
+    - ImportDataBaseCommand for data imports
+    - Built-in arguments (dry-run, batch size, threading, etc.)
+    - Complete examples and best practices
 
 ## Installation
 
@@ -204,11 +204,11 @@ See **[Management Commands](commands.md)** for data import patterns.
 For detailed documentation, examples, and API reference:
 
 - **[Database Utilities Documentation](db.md)**
-  - Complete guide to bulk operations, model utilities,
-    field introspection, and SQL helpers
+    - Complete guide to bulk operations, model utilities,
+      field introspection, and SQL helpers
 
 - **[Management Commands Documentation](commands.md)**
-  - Complete guide to command framework, data imports, and best practices
+    - Complete guide to command framework, data imports, and best practices
 
 ## External Resources
 

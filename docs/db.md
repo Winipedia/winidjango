@@ -144,8 +144,8 @@ def bulk_delete_in_steps[TModel: Model](
 **Returns:**
 
 - Tuple of `(total_count, count_by_model_dict)`
-  - `total_count`: Total number of objects deleted
-  - `count_by_model_dict`: Dictionary mapping model names to deletion counts
+    - `total_count`: Total number of objects deleted
+    - `count_by_model_dict`: Dictionary mapping model names to deletion counts
 
 **Example:**
 
@@ -257,10 +257,10 @@ def get_differences_between_bulks(
 **Returns:**
 
 - 4-tuple of:
-  1. Objects in `bulk1` but not in `bulk2`
-  2. Objects in `bulk2` but not in `bulk1`
-  3. Objects in both (from `bulk1`)
-  4. Objects in both (from `bulk2`)
+    1. Objects in `bulk1` but not in `bulk2`
+    2. Objects in `bulk2` but not in `bulk1`
+    3. Objects in both (from `bulk1`)
+    4. Objects in both (from `bulk2`)
 
 **Example:**
 
@@ -686,10 +686,10 @@ def get_fields[TModel: Model](
 **Returns:**
 
 - List of all field objects including:
-  - Regular fields (CharField, IntegerField, etc.)
-  - Foreign keys (ForeignKey, OneToOneField)
-  - Reverse relationships (ForeignObjectRel)
-  - Generic foreign keys (GenericForeignKey)
+    - Regular fields (CharField, IntegerField, etc.)
+    - Foreign keys (ForeignKey, OneToOneField)
+    - Reverse relationships (ForeignObjectRel)
+    - Generic foreign keys (GenericForeignKey)
 
 **Example:**
 
@@ -811,8 +811,8 @@ def execute_sql(
 **Returns:**
 
 - Tuple of `(column_names, rows)`
-  - `column_names`: List of column names
-  - `rows`: List of result rows (each row is a tuple)
+    - `column_names`: List of column names
+    - `rows`: List of result rows (each row is a tuple)
 
 **Example:**
 
@@ -952,7 +952,7 @@ if to_create:
 ## See Also
 
 - **[Management Commands Documentation](commands.md)**
-  - Command framework and data import
+    - Command framework and data import
 - **[Main Documentation](index.md)** - Overview and quick start
 - **[Django Documentation](https://docs.djangoproject.com/)** -
 Official Django docs
