@@ -11,18 +11,20 @@ from typing import TYPE_CHECKING, Any
 from django.db.models import Field, Model
 
 if TYPE_CHECKING:
+    from collections.abc import Sequence
+
     from django.contrib.contenttypes.fields import GenericForeignKey
     from django.db.models.fields.related import ForeignObjectRel
     from django.db.models.options import Options
 
 
 def get_field_names(
-    fields: "list[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
+    fields: "Sequence[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
 ) -> list[str]:
     """Return the ``name`` attribute for a list of Django field objects.
 
     Args:
-        fields (list[Field | ForeignObjectRel | GenericForeignKey]):
+        fields (Sequence[Field | ForeignObjectRel | GenericForeignKey]):
             Field objects obtained from a model's ``_meta.get_fields()``.
 
     Returns:
@@ -33,7 +35,7 @@ def get_field_names(
 
 def get_fields[TModel: Model](
     model: type[TModel],
-) -> "list[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]":
+) -> "Sequence[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]":
     """Return all field objects for a Django model.
 
     This wraps ``model._meta.get_fields()`` and is typed to include
@@ -44,7 +46,7 @@ def get_fields[TModel: Model](
         model (type[Model]): Django model class.
 
     Returns:
-        list[Field | ForeignObjectRel | GenericForeignKey]: All field
+        Sequence[Field | ForeignObjectRel | GenericForeignKey]: All field
             objects associated with the model.
     """
     return get_model_meta(model).get_fields()

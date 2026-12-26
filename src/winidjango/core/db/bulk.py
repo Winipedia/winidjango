@@ -8,7 +8,7 @@ previewing cascade deletions.
 """
 
 from collections import defaultdict
-from collections.abc import Callable, Generator, Iterable
+from collections.abc import Callable, Generator, Iterable, Sequence
 from functools import partial
 from itertools import islice
 from typing import TYPE_CHECKING, Any, Literal, cast, get_args, overload
@@ -140,7 +140,7 @@ def bulk_update_in_steps[TModel: Model](
 def get_differences_between_bulks[TModel1: Model, TModel2: Model](
     bulk1: list[TModel1],
     bulk2: list[TModel2],
-    fields: "list[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
+    fields: "Sequence[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
 ) -> tuple[list[TModel1], list[TModel2], list[TModel1], list[TModel2]]:
     """Return differences and intersections between two bulks of the same model.
 

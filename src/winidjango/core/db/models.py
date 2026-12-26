@@ -17,13 +17,15 @@ from django.forms.models import model_to_dict
 from winidjango.core.db.fields import get_field_names, get_fields
 
 if TYPE_CHECKING:
+    from collections.abc import Sequence
+
     from django.contrib.contenttypes.fields import GenericForeignKey
     from django.db.models.options import Options
 
 
 def hash_model_instance(
     instance: Model,
-    fields: "list[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
+    fields: "Sequence[Field[Any, Any] | ForeignObjectRel | GenericForeignKey]",
 ) -> int:
     """Compute a deterministic hash for a model instance.
 
@@ -34,7 +36,7 @@ def hash_model_instance(
 
     Args:
         instance (Model): The Django model instance to hash.
-        fields (list[Field | ForeignObjectRel | GenericForeignKey]):
+        fields (Sequence[Field | ForeignObjectRel | GenericForeignKey]):
             Field objects that should be included when computing the hash.
 
     Returns:

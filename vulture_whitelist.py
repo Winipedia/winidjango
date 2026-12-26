@@ -1,5 +1,6 @@
 """Explicit references for reviewed dead code false positives."""
 
+from collections.abc import Sequence
 from typing import Self
 
 from django.contrib.contenttypes.fields import GenericForeignKey
@@ -22,11 +23,6 @@ _COMMAND_OVERRIDES = (
 )
 _COMMANDS = (ImportDataBaseCommand,)
 _CONFIG_FILES = (DjangoPyprojectConfigFile,)
-_DJANGO_MODEL_PROTOCOL = (
-    Field,
-    ForeignObjectRel,
-    Self,
-)
 _DJANGO_MODELS = (
     BaseModel,
     BaseModel.created_at,
@@ -43,4 +39,10 @@ _PUBLIC_HELPERS = (
     bulk.multi_simulate_bulk_deletion,
     setup.migrate_safely,
     sql.execute_sql,
+)
+_TYPING = (
+    Sequence,
+    Field,
+    ForeignObjectRel,
+    Self,
 )
